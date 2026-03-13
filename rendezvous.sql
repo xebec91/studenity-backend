@@ -1,0 +1,8 @@
+CREATE TABLE rendezvous (
+	id SERIAL PRIMARY KEY,
+	user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+	psychologue_id INTEGER REFERENCES psychologues(id) ON DELETE CASCADE,
+	date_rendezvous TIMESTAMP NOT NULL,
+	statut VARCHAR(30) DEFAULT 'confirmé',
+	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

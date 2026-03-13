@@ -1,0 +1,10 @@
+CREATE TABLE users (
+	id SERIAL PRIMARY KEY,
+	prenom VARCHAR(50),
+	nom VARCHAR(50),
+	email VARCHAR(100) UNIQUE,
+	password TEXT,
+	telephone VARCHAR(20),
+	pays VARCHAR(50),
+	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
